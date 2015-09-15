@@ -21,3 +21,5 @@ http://wh.cs.vsb.cz/sps/images/a/a3/DSLAM-VLAN_lic060_wal073_hor460.pdf
 http://www.juniper.net/techpubs/en_US/junos13.2/information-products/pathway-pages/subscriber-access/dynamic-vlans/subscriber-management-dynamic-vlans.pdf 
 
 http://www.slideshare.net/sanss40/vlan-10706040
+
+https://sites.google.com/site/amitsciscozone/home/switching/dynamic-vlan-membership
