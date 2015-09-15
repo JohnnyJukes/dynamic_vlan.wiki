@@ -1,0 +1,21 @@
+Welcome to the dynamic_vlan wiki!
+
+**Zdroje**
+
+http://www.firewall.cx/networking-topics/vlan-networks/designing-vlans/217-dynamic-vlans.html
+
+http://www.samuraj-cz.com/clanek/vlan-virtual-local-area-network/
+
+http://www.hp.com/rnd/support/config_examples/gvrp_use.pdf
+
+http://community.brocade.com/dtscp75322/attachments/dtscp75322/EthernetSwitchesRouters/140/1/Guide+on+Configuring+Dynamic+vlan+802.1x+Authentication_1.pdf
+
+http://tw.sophos.com/sophos/docs/eng/manuals/nacadv8021x_32_tgeng.pdf
+
+http://www.kis.fri.uniza.sk/~palo/Netacad/LST/ccna3/CCNA3_Ch3-Ch4-VLANs,vtp.pdf
+
+http://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/20ew/configuration/guide/config/vmps.pdf
+
+http://wh.cs.vsb.cz/sps/images/a/a3/DSLAM-VLAN_lic060_wal073_hor460.pdf
+
+http://www.juniper.net/techpubs/en_US/junos13.2/information-products/pathway-pages/subscriber-access/dynamic-vlans/subscriber-management-dynamic-vlans.pdf PAGE 4
