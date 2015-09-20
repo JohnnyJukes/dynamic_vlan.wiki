@@ -23,3 +23,5 @@ http://www.juniper.net/techpubs/en_US/junos13.2/information-products/pathway-pag
 http://www.slideshare.net/sanss40/vlan-10706040
 
 https://sites.google.com/site/amitsciscozone/home/switching/dynamic-vlan-membership
+
+http://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-vlan/71683-dynamicvlan-config.html !!
