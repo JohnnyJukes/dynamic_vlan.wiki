@@ -24,4 +24,6 @@ http://www.slideshare.net/sanss40/vlan-10706040
 
 https://sites.google.com/site/amitsciscozone/home/switching/dynamic-vlan-membership
 
-http://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-vlan/71683-dynamicvlan-config.html !!
+http://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-vlan/71683-dynamicvlan-config.html 
+
+https://dani33l.wordpress.com/?s=radius+server
