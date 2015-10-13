@@ -26,4 +26,4 @@ https://sites.google.com/site/amitsciscozone/home/switching/dynamic-vlan-members
 
 http://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-vlan/71683-dynamicvlan-config.html 
 
-https://dani33l.wordpress.com/?s=radius+server
+https://dani33l.wordpress.com/?s=radius+server - konfigurace radius serveru
