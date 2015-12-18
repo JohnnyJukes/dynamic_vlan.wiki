@@ -26,11 +26,13 @@ https://sites.google.com/site/amitsciscozone/home/switching/dynamic-vlan-members
 
 http://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-vlan/71683-dynamicvlan-config.html 
 
-https://dani33l.wordpress.com/?s=radius+server - konfigurace radius serveru
-
 Nastavení proxy
 
 export http_proxy=http://192.168.1.1:800
 export https_proxy=http://192.168.1.1:800
 
 Cisco tutorials ---> http://cisco.edu.mn/Download/CCNA_R&S_1_Lab_Activities/
+
+https://dani33l.wordpress.com/?s=radius+server - konfigurace radius serveru
+
+http://computerworld.cz/internet-a-komunikace/zabezpecte-si-wi-fi-v-rezimu-enterprise-51826 - výhody
