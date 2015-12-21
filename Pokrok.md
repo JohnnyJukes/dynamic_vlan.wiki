@@ -36,3 +36,5 @@ Cisco tutorials ---> http://cisco.edu.mn/Download/CCNA_R&S_1_Lab_Activities/
 https://dani33l.wordpress.com/?s=radius+server - konfigurace radius serveru
 
 http://computerworld.cz/internet-a-komunikace/zabezpecte-si-wi-fi-v-rezimu-enterprise-51826 - výhody
+
+https://www.howtoforge.com/how-to-set-up-a-wireless-network-using-wpa-wpa2-with-radius-authentication-with-ciitix-wifi-p2 - konfigurace daloradius
