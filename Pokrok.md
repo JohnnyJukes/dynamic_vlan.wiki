@@ -38,3 +38,11 @@ https://dani33l.wordpress.com/?s=radius+server - konfigurace radius serveru
 http://computerworld.cz/internet-a-komunikace/zabezpecte-si-wi-fi-v-rezimu-enterprise-51826 - výhody
 
 https://www.howtoforge.com/how-to-set-up-a-wireless-network-using-wpa-wpa2-with-radius-authentication-with-ciitix-wifi-p2 - konfigurace daloradius
+
+PEAP
+PEAP je metoda ověřování, která pomocí protokolu TLS zvyšuje zabezpečení dalších protokolů ověřování EAP. Ověřování PEAP poskytuje následující výhody: Šifrovací kanál sloužící k ochraně metod EAP s protokolem PEAP, obsah dynamického klíče generovaný z protokolu TLS, rychlé obnovení připojení (schopnost opětovného připojení k bezdrátovému přístupovému bodu pomocí klíčů relace uložených v mezipaměti, které umožňují rychlý přechod mezi bezdrátovými přístupovými body) a ověření serveru, které lze použít k ochraně proti zavedení neoprávněného bezdrátového přístupového bodu.
+Proces ověření PEAP
+Proces ověření PEAP se skládá ze dvou fází:
+Ověření serveru a vytvoření šifrovacího kanálu protokolu TLS. Server provede vlastní identifikaci u klienta odesláním informací certifikátu klientovi. Jakmile klient ověří identitu serveru, bude generován hlavní tajný klíč. Pomocí klíčů relace, které jsou odvozeny od hlavního tajného klíče, bude potom vytvořen šifrovací kanál protokolu TLS, který bude šifrovat veškerou následnou komunikaci mezi serverem a bezdrátovým klientem. 
+Spojení pomocí protokolu EAP a ověření uživatele a klientského počítače. Celé spojení pomocí protokolu EAP mezi klientem a serverem je zhuštěno do šifrovacího kanálu protokolu TLS. Při použití protokolu PEAP můžete k ověření uživatele a klientského počítače použít libovolnou z několika metod ověřování EAP, například hesla, karty Smart Card a certifikáty.
+Klíče relace generované během procesu ověření PEAP poskytují obsah klíče šifrovacím klíčům WEP (Wired Equivalent Privacy), které šifrují data odesílaná mezi bezdrátovými klienty a bezdrátovými přístupovými body.
