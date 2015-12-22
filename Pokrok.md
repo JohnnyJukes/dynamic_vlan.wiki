@@ -46,3 +46,8 @@ Proces ověření PEAP se skládá ze dvou fází:
 Ověření serveru a vytvoření šifrovacího kanálu protokolu TLS. Server provede vlastní identifikaci u klienta odesláním informací certifikátu klientovi. Jakmile klient ověří identitu serveru, bude generován hlavní tajný klíč. Pomocí klíčů relace, které jsou odvozeny od hlavního tajného klíče, bude potom vytvořen šifrovací kanál protokolu TLS, který bude šifrovat veškerou následnou komunikaci mezi serverem a bezdrátovým klientem. 
 Spojení pomocí protokolu EAP a ověření uživatele a klientského počítače. Celé spojení pomocí protokolu EAP mezi klientem a serverem je zhuštěno do šifrovacího kanálu protokolu TLS. Při použití protokolu PEAP můžete k ověření uživatele a klientského počítače použít libovolnou z několika metod ověřování EAP, například hesla, karty Smart Card a certifikáty.
 Klíče relace generované během procesu ověření PEAP poskytují obsah klíče šifrovacím klíčům WEP (Wired Equivalent Privacy), které šifrují data odesílaná mezi bezdrátovými klienty a bezdrátovými přístupovými body.
+
+https://networklessons.com/wireless/peap-and-eap-tls-on-server-2008-and-cisco-wlc/ - návod
+
+https://www.youtube.com/watch?v=g-0MM_tK-Tk - youtube návod
+
