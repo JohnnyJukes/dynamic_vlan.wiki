@@ -51,3 +51,4 @@ https://networklessons.com/wireless/peap-and-eap-tls-on-server-2008-and-cisco-wl
 
 https://www.youtube.com/watch?v=g-0MM_tK-Tk - youtube návod
 
+http://www.gljs.sk/linux/radius.html - slovenský návod (ZeroShell)
